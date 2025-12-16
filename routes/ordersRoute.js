@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const {v4 : uuidv4} = require("uuid");
 const Order = require("../models/orderModel");
-const stripe = require("stripe")("sk_test_51Nn3kaAyvGhGYWANfMlzdzxFKnGg8ax2vdh53YPAdoJCw7dBxK7v3akcO7VLQahJ1SrdyC5ntpsQuQQt0sVT2kuG00MTeCvkgO");
+const stripe = require("stripe")("**YOUR_STRIPE**");
 
 
 router.post("/placeorder", async(req, res) =>{
