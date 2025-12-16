@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@1,500&display=swap');
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: 'Roboto', sans-serif !important;
+  background-color: lightblue !important;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.nav-link{
+  color:black !important;
+}
+ul {
+  list-style-type: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+li {
+  float: right !important;
+  margin: 10px;
+}
+li a {
+  display: block;
+  padding: 8px;
+}
+.ml-auto{
+  margin-left: auto !important;
+}
+
+h1{
+  font-size: 20px !important;
+}
+.img-fluid{
+  height: 200px !important;
+  width: 200px !important;
+}
+.flex-container{
+  display: flex !important;
+}
+.btn{
+  background-color: lightgrey !important;
+  color: black !important;
+}
+select{
+  box-shadow: none !important;
+}
+#moja-kosarica-naslov{
+  font-size: 30px !important;
+}
+#moja-kosarica-detalji{
+  text-align: left !important;
+  margin: 10px;
+  width: 100%;
+}
+.fa{
+  color: gray !important;
+  margin: 5px !important;
+}
+#moja-kosarica-slika{
+  margin: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+#moja-kosarica-smece{
+  margin-top: 30px !important;
+  margin: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+#moja-kosarica-ukupno{
+  font-size: 30px !important;
+}
+#moja-kosarica-placanje {
+  text-align: right;
+}
+#moja-kosarica-placanje button{
+  margin-top: 10px;
+  background-color: green !important;
+  color: white !important;
+}
+@media (max-width: 767px) {
+  #moja-kosarica-placanje {
+    text-align: center;
+  }
+}
+#registracija-forma{
+  background-color: white;
+  padding: 20px;
+}
+#btn-registracija{
+  background-color: lightblue !important;
+  color: black !important;
+  margin: 20px;
+}
+#registracija-forma label{
+  text-align: left;
+  display: block;
+}
+#registracija-forma h1{
+  font-size: 30px !important;
+}
+#btn-login{
+  background-color: lightblue !important;
+  color: black !important;
+  margin: 20px;
+}
+#login-forma{
+  background-color: white;
+  padding: 20px;
+}
+#login-forma label{
+  text-align: left;
+  display: block;
+}
+#login-forma h1{
+  font-size: 30px !important;
+}
+#moje-narudzbe-container{
+  background-color: white;
+}
+#moje-narudzbe-container p{
+  margin: 0px;
+  font-size: 15px;
+}
+#moje-narudzbe-narudzba{
+  text-align: left;
+  width: 100%;
+  margin: 10px;
+}
+#moje-narudzbe-adresa{
+  text-align: left;
+  width: 100%;
+  margin: 10px;
+}
+#moje-narudzbe-detalji{
+  text-align: left;
+  width: 100%;
+  margin: 10px;
+}
+#korisnik-id{
+  text-align: left;
+  width: 100%;
+  margin: 10px;
+}
+

@@ -1,0 +1,902 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION</title>
+    <meta name="description" content="A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION. Corporate trainings in any language that you desire with Turkish and British expert trainers. Join our virtual trainings from wherever you are or we can organize trainings in contracted hotels.">
+    <link rel="dns-prefetch" href="//www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="//cdn.bilginc.com" />
+
+        <link rel="canonical" href="https://bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/" />
+        <meta property='og:url' content='https://bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/' />
+
+
+
+    <meta name="author" content="Bilginç IT Academy">
+    <meta property='og:title' content='A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION' />
+    <meta property='og:description' content='A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION. Corporate trainings in any language that you desire with Turkish and British expert trainers. Join our virtual trainings from wherever you are or we can organize trainings in contracted hotels.' />
+
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bilginç IT Academy" />
+        <meta property='og:image' content='https://bilginc.com/blog/a-beginners-guide-to-react-js-2023-edition.png' />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@BilgincITAcadem" />
+    <meta name="twitter:domain" content="https://bilginc.com/" />
+    <meta name="twitter:title" content="A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION" />
+    <meta name="twitter:description" content="A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION. Corporate trainings in any language that you desire with Turkish and British expert trainers. Join our virtual trainings from wherever you are or we can organize trainings in contracted hotels." />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="//cdn.bilginc.com/assets/img/fav/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="//cdn.bilginc.com/assets/img/fav/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="//cdn.bilginc.com/assets/img/fav/favicon-16x16.png">
+    <link rel="mask-icon" href="//cdn.bilginc.com/assets/img/fav/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#054f87">
+
+    
+    <link rel="preload" as="style" href="//cdn.bilginc.com/assets/css/minified/coreV1-4.min.css">
+    <link rel="preload" as="script" href="//cdn.bilginc.com/assets/js/minified/merge.min.js">
+
+    <link href="//cdn.bilginc.com/assets/css/minified/coreV1-4.min.css" rel="stylesheet" />
+
+
+
+    
+    <script type="application/ld+json"> {"@context": "https://schema.org","@type": "FAQPage","mainEntity": [{"@type": "Question","name": "What is the difference between ReactNative and ReactJS?","acceptedAnswer": {"@type": "Answer","text": "React JS is a JavaScript library used for building web applications, while React Native is a framework for building mobile applications using JavaScript and React. While React JS is designed for building web interfaces, React Native allows developers to build native mobile applications for iOS and Android using a similar component-based approach. This means that developers can reuse much of their React JS code when building mobile applications with React Native, but will also need to learn the specific platform differences and limitations. Overall, React JS and React Native are both powerful tools for building modern, dynamic applications, but they serve different purposes and require different skillsets."}}]}</script>
+
+
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-NVKTJLV');</script>
+    <!-- End Google Tag Manager -->
+
+
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NVKTJLV"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Preloader -->
+    <!-- End Preloader -->
+    <!-- Navbar -->
+    <div class="navbar-area fixed-top">
+        <div class="mobile-nav">
+            <a class="logo" href="/en/">
+                <img src="//cdn.bilginc.com/assets/img/logo-mobile.svg" class="mobile-logo-svg" width="140" height="35" alt="Bilginç IT Academy" />
+            </a>
+        </div>
+        <div class="main-nav">
+            <div class="container-fluid">
+                <nav class="navbar navbar-expand-md navbar-light">
+                    <a class="navbar-brand" href="/en/">
+                        <img src="//cdn.bilginc.com/assets/img/logo.svg" class="logo-svg" width="200" height="50" alt="Bilginç IT Academy" />
+                    </a>
+                    <div class="menu-side d-none d-xl-block">
+                        <a href="tel:+902122827700">
+                            <i class='bx bxs-phone-call'></i> +90 212 282 7700
+                        </a>
+                        <a href="mailto:info@bilginc.com"><i class='bx bxs-envelope'></i> info@bilginc.com</a>
+                    </div>
+                    <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
+                        
+<ul class="navbar-nav">
+    <li class="nav-item">
+        <a href="#" class="nav-link dropdown-toggle active">Trainings <i class='bx bx-chevron-down'></i></a>
+        <ul class="dropdown-menu">
+            <li class="nav-item">
+                <a class="nav-link" href="/en/trainings/">Training Catalog</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link dropdown-toggle">
+                    Vendor Trainings <i class='bx bx-chevron-down'></i>
+                </a>
+                <ul class="dropdown-menu low-pad">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/red-hat/f7/">Red Hat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/vmware/f7/">VMware</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/itil/f7/">ITIL</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/togaf/f10/">TOGAF</a>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/isc-2/f7/">(ISC)&#178;</a></li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/amazon/f7/">AWS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/oracle/f7/">Oracle</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/en/trainings/microsoft/microsoft-azure/f8/">Azure</a>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/iiba/f7/">CBAP</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/istqb/f7/">ISTQB</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/devops-institute/f7/">DevOps</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/docker/f7/">Docker</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/java-and-javascript/f10/">Java</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/microsoft/f7/">Microsoft</a></li>
+                    <li class="nav-item"><a href="/en/training/cobit-5-foundation-956-training/">COBIT</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/pmi-project-management-institute/f7/">PMP</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/en/trainings/python/f7/">Python</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/en/specialisms-trainings/v/">All Vendors</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a href="/en/1075/sectors" class="nav-link">Trainings by Sectors</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/en/trainingcalendar/">Training Calendar</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link dropdown-toggle">Red Hat<i class='bx bx-chevron-down'></i></a>
+                <ul class="dropdown-menu">
+
+                    <li class="nav-item">
+                        <a href="/en/trainings/red-hat/f7#trainings" class="nav-link">Training Catalog</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/en/trainingcalendar/red-hat" class="nav-link">Red Hat Training Calendar</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/en/trainings/red-hat/f7#blogs" class="nav-link">Blogs</a>
+                    </li>
+
+                </ul>
+            </li>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link dropdown-toggle">VMware<i class='bx bx-chevron-down'></i></a>
+                <ul class="dropdown-menu">
+
+                    <li class="nav-item">
+                        <a href="/en/trainings/vmware/f7#trainings" class="nav-link">Training Catalog</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/en/trainingcalendar/vmware" class="nav-link">VMware Training Calendar</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/en/trainings/vmware/f7#blogs" class="nav-link">Blogs</a>
+                    </li>
+
+                </ul>
+            </li>
+        </ul>
+    </li>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link dropdown-toggle">Corporate <i class='bx bx-chevron-down'></i></a>
+                <ul class="dropdown-menu">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/en/51/about-us/">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/en/53/references/">References</a>
+                        </li>
+                </ul>
+            </li>
+    <li class="nav-item">
+        <span class="tooltip-span">Free webinar</span>
+        <a href="#" class="nav-link dropdown-toggle">Resources <i class='bx bx-chevron-down'></i></a>
+        <ul class="dropdown-menu">
+            <li class="nav-item">
+                <a class="nav-link" href="/en/blog/">Blog</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/en/online-academy/">Online Academy</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/en/online-academy/videos/">Videos</a>
+            </li>
+           
+            <li class="nav-item">
+                <a class="nav-link" href="/en/online-academy/free-documents/">Free Documents</a>
+            </li>
+        </ul>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/en/contact/">Contact</a>
+    </li>
+</ul>
+
+                        <div class="side-nav dropdown">
+
+                            
+            <button class="btn  dropdown-toggle btn-language menu-button" type="button" id="dropdownLanguageButton" aria-label="Change Language" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class='bx bx-world'></i> English
+            </button>
+            <div class="dropdown-menu  language-dropdown" aria-labelledby="dropdownLanguageButton" id="languageDropdown">
+
+
+            </div>
+
+
+                            <a class="btn d-xl-none menu-button" href="tel:+902122827700" onclick="gtag('event','click',{'event_category':'Phone_Top_Button','event_label':'bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/'})">
+                                <i class='bx bxs-phone-call'></i> 0 212 282 7700
+                            </a>
+                            <button type="button" data-toggle="modal" data-target="#searchModal" class="btn menu-button search-modal-button" aria-label="search"><i class='bx bx-search-alt'></i> </button>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+
+    
+
+
+
+<!-- Page Title -->
+<div class="page-title-area">
+    <div class="d-table">
+        <div class="d-table-cell">
+            <div class="container">
+                <div class="title-item">
+                    <h1>A BEGINNER&#x27;S GUIDE TO REACT JS - 2023 EDITION</h1>
+                    <nav aria-label="breadcrumb" class="mb-4">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="/en/">Home</a></li>
+                            <li class="breadcrumb-item"><a href="/en/blog/">Blog</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">A BEGINNER&#x27;S GUIDE TO REACT JS - 2023 EDITION</li>
+                        </ol>
+                    </nav>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Page Title -->
+<!-- Candidate Details -->
+<div class="person-details-area mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="details-item">
+                    <div>
+                        <p>
+                            <h2>What is React JS?</h2><p>React JS is a powerful JavaScript library used by developers to build user interfaces for web applications. It was initially created by Facebook in 2011 to improve the performance of their website, and it has since gained widespread adoption by developers worldwide. One of the key advantages of React JS is its virtual DOM, which allows it to efficiently update the user interface without needing to reload the entire page. Additionally, React JS makes it easy to create reusable components, which can help simplify complex codebases and make development faster and more efficient.</p><p>React JS is also known for its ease of use, making it an excellent choice for beginners who want to learn how to build web applications. In this article, we'll introduce you to some of the basic concepts of React JS, including components, JSX, props, and state. We'll also provide some resources to help you get started with learning React JS, including popular online courses and tips for practicing your coding skills. Whether you're new to web development or looking to expand your skills, React JS is a powerful tool that can help you create dynamic, responsive web applications that engage users and enhance their experience.</p><p><img class="fr-fic fr-dib" alt="A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION" loading="lazy" src="//cdn.bilginc.com/assets/img/pixel.gif" data-src="https://bilginc.com/editorFiles/3147aa77.png" style="width: 392px;"></img></p><h3>Advantages to using React JS to build web applications:</h3><p>React JS is a powerful tool for building user interfaces that are fast, efficient, and responsive. Its virtual DOM, reusable components, ease of use, and supportive community make it a popular choice for developers of all levels. Here are some advantages that may convince you to learn React JS:</p><p><strong>Virtual DOM:</strong> React JS uses a virtual DOM (Document Object Model) to efficiently update the user interface. The virtual DOM is a lightweight copy of the actual DOM, which allows React to make changes to the user interface without reloading the entire page. This makes the user experience smoother and more responsive.</p><p><strong>Reusable components:</strong> React JS allows developers to create reusable components, which are small, independent pieces of code that can be used in multiple places throughout an application. This makes it easier to manage complex codebases and reduces the amount of code that needs to be written, making development faster and more efficient.</p><p><strong>Easy to learn:</strong> React JS has a relatively shallow learning curve compared to other front-end frameworks, making it a popular choice for beginners. Its syntax is similar to HTML, which many developers are already familiar with, and its component-based architecture is intuitive and easy to understand.</p><p><strong>Developer tools: </strong>React JS also offers a range of developer tools that can help streamline the development process, including:</p><ul><li>React Developer Tools: This is a browser extension that allows developers to inspect and debug React component hierarchies in the Chrome, Firefox, and Edge browsers. It provides an easy-to-use interface for analyzing and manipulating components, props, and state.</li><li>Redux DevTools: Redux is a popular state management library for React JS applications, and Redux DevTools is a browser extension that helps developers debug and test Redux applications. It provides a powerful set of tools for analyzing and manipulating the state of a Redux store.</li><li>React Profiler: This is a built-in tool in React JS that helps developers identify performance bottlenecks in their applications. It provides detailed information about how components are rendering and how long it takes to update the user interface.</li><li>ESLint: This is a popular linter tool that helps ensure code consistency and catch common errors in React JS code. It can be customized to enforce specific coding standards and best practices, making it an essential tool for maintaining code quality.</li></ul><p><strong>Open source:</strong> React JS is an open-source project. It was initially developed by Facebook, but it has since been released under an open-source license and is maintained by a community of developers. This means that anyone can use, modify, and distribute React JS for free, subject to the terms of the license. The open-source nature of React JS has helped to fuel its popularity and has led to the creation of many additional libraries, tools, and resources that extend its functionality and make it easier to use. </p><p><strong>Large community:</strong> React JS has a large and active community of developers who contribute to its ongoing development and provide support and resources for beginners. This community has created a wealth of documentation, tutorials, and open-source libraries that make it easier to learn and use React JS.</p><h3><br></h3><h3>Basic Concepts of React JS</h3><p>Here are some of the basic concepts of React JS that every beginner should understand:</p><p><strong>Components:</strong> Components are the building blocks of React JS applications. A component is a small, independent piece of code that defines a specific part of the user interface. Components can be combined to create complex user interfaces, and they can be reused in multiple places throughout an application.</p><p><strong>JSX:</strong> JSX is a syntax extension for JavaScript that allows developers to write HTML-like code in their JavaScript files. It's similar to a template language, but instead of using a separate syntax, JSX allows developers to write code that looks like HTML directly in their JavaScript files.</p><p>Here is an example of React JSX:</p><p>const element = &lt;h1&gt;Hello, world!&lt;/h1&gt;;</p><p>In this example, we're creating a new element that represents an h1 heading with the text &quot;Hello, world!&quot;. This element can be rendered to the DOM using React's rendering functions.</p><p>JSX has a few key benefits:</p><ul><li>Familiar syntax: If you're familiar with HTML, then JSX should be easy to pick up. The syntax is very similar, which makes it easy to read and write.</li><li>Improved performance: Because JSX is compiled to JavaScript, it can be optimized by tools like Babel to generate faster and more efficient code.</li><li>Reduced code complexity: By allowing developers to write HTML-like code directly in their JavaScript files, JSX can help reduce the complexity of React applications and make them easier to read and maintain.</li></ul><p><strong>Props:</strong> Props (short for &quot;properties&quot;) are a way of passing data from one component to another. They are similar to function arguments in that they allow developers to pass values from a parent component to a child component.</p><p><strong>State:</strong> State is a JavaScript object that represents the current state of a component. It can be updated dynamically and when it changes, React automatically re-renders the component to reflect the new state. State is used to manage dynamic data in React JS applications and  it allows developers to create interactive and dynamic user interfaces. In React JS, state is often used in conjunction with props to manage the data flow between components. Props are used to pass data down from a parent component to a child component, while state is used to manage the data within a component itself.</p><p>Developers may build straightforward React JS applications and start exploring more complex features and functionality by grasping these fundamental ideas. These ideas are also essential to comprehending how React JS functions and can assist programmers in creating scalable, effective, and maintainable programs.</p><p><br></p><h3>What is React JS Map?</h3><p>In React JS, the<span style="color: rgb(55, 65, 81);  font-style: normal; font-weight: 400; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248); float: none;"> </span><code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600; font-style: normal; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248);">map()</code><span style="color: rgb(55, 65, 81);  font-style: normal; font-weight: 400; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248); float: none;"> </span> function is used to loop over an array of data and return a new array with modified data. The <span style="color: rgb(55, 65, 81);  font-style: normal; font-weight: 400; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248); float: none;"> </span><code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600; font-style: normal; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248);">map()</code><span style="color: rgb(55, 65, 81);  font-style: normal; font-weight: 400; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248); float: none;"> </span> function is a built-in JavaScript function, but it's commonly used in React JS applications to generate dynamic lists of data.</p><p>Here's an example of how <span style="color: rgb(55, 65, 81);  font-style: normal; font-weight: 400; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248); float: none;"> </span><code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600; font-style: normal; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248);">map()</code><span style="color: rgb(55, 65, 81);  font-style: normal; font-weight: 400; text-align: start; white-space: pre-wrap; background-color: rgb(247, 247, 248); float: none;"> </span> can be used in a React component:</p><p>function MyComponent(props) {</p><p>  const names = [&quot;Alice&quot;, &quot;Bob&quot;, &quot;Charlie&quot;];</p><p>  const items = names.map((name) =&gt; &lt;li&gt;{name}&lt;/li&gt;);</p><p>  return &lt;ul&gt;{items}&lt;/ul&gt;;</p><p>}</p><p>In this example, we are creating a new array called  <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">items</code> by mapping over the  <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">names</code> array using the <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">map()</code>  function. For each name in the <em>names </em>array, we're returning a new <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">&lt;li&gt;</code> element with the name as its text content. Finally, we're rendering the <em>items </em>array as an unordered list.</p><p>Using <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">map()</code> in this way allows us to generate dynamic lists of data without having to manually write out each item. Instead, we can define a template for each item using JSX and let <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">map()</code> generate the final list for us.</p><p>So, <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">map()</code> is a powerful tool for generating dynamic lists of data in React JS applications. By using <code style="border: 0px solid rgb(217, 217, 227);  font-weight: 600;">map()</code> to transform data, developers can create reusable and flexible components that can display a wide range of information in a user-friendly way.</p><p><img class="fr-fic fr-dib" alt="A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION" loading="lazy" src="//cdn.bilginc.com/assets/img/pixel.gif" data-src="https://bilginc.com/editorFiles/4b084d8c.png" style="width: 594px;"></img></p><h2>Tips for Learning React JS</h2><p>These tips are great for new beginners!<br><br></p><h3>Start with the basics:</h3><p>When learning React JS, it's important to start with the fundamentals. This means learning how to create components, use state and props, and render elements to the DOM. Once you have a solid understanding of these concepts, you can move on to more advanced topics like managing state with Redux, working with APIs, and creating reusable components.</p><p>Some resources for learning the basics of React JS include the official React documentation, online tutorials and courses, and books on the subject. It's also helpful to practice writing code and experimenting with different features and techniques.</p><p>Don't forget to explore our <a href="https://bilginc.com/en/online-academy/" target="_blank"><strong>Online Academy page</strong></a> to find free online courses. We offer free documents <a href="https://bilginc.com/en/online-academy/free-documents/" target="_blank"><strong>on this page</strong></a>, you can download this e-books for free as PDF files!<br><br></p><h3>Follow along with tutorials: </h3><p>There are many online tutorials and courses that can help you learn React JS. Follow along with a tutorial to get a better understanding of how React JS works.<br><br></p><h3>Practice!: </h3><p>The best way to learn React JS is to practice writing code. Build small projects and try to implement different features and techniques. They're a great way to practice writing React code and gain hands-on experience building real applications.</p><p>Here are three small projects that are great for beginners learning React JS:</p><ul><li>To-Do List App: A to-do list app is a classic beginner project that can help you learn the basics of React JS. You can create a simple app that allows users to add, delete, and edit tasks. You can also use local storage to save the tasks so that they persist even after the user refreshes the page.</li><li>Weather App: A weather app is another great project for beginners. You can use an API like OpenWeatherMap to fetch weather data and display it in your app. You can also add features like searching for a specific location, displaying the current weather and forecast, and allowing users to toggle between Fahrenheit and Celsius.</li><li>Quiz App: A quiz app is a fun and interactive project that can help you learn more advanced React JS concepts like routing and state management. You can create a quiz that asks users a series of questions and displays their score at the end. You can also add features like timed questions and the ability to save and share scores.</li></ul><p><br></p><h3>Use React developer tools:</h3><p>React developer tools are a set of browser extensions and tools that can help you debug and understand your React applications. They allow you to inspect the component hierarchy, view the props and state of each component, and see how changes in state or props affect the rendering of the application.</p><p>Some popular React developer tools include the React Developer Tools browser extension, the React Profiler tool, and the React Testing Library. These tools can help you identify and fix issues in your code, optimize your application's performance, and gain a deeper understanding of how React works.<br><br></p><h3>Join the React community: </h3><p>The React community is large and welcoming. Join online forums and communities to connect with other developers and learn from their experiences. You can find a list of React-related communuties that you can be a part of, <a href="https://reactjs.org/community/support.html" target="_blank">on this page</a>.</p><p><strong>Let's wrap it up!</strong></p><p>In conclusion, React JS is a powerful and popular JavaScript library for building dynamic user interfaces. With its intuitive component-based architecture, efficient rendering, and large ecosystem of developer tools and resources, React JS is a great choice for web developers looking to create scalable and interactive applications.</p><p>If you're interested in learning more about React JS, there are many resources available, from online courses and tutorials to books and documentation. Enrolling in a comprehensive React JS course can be an excellent way to accelerate your learning and gain hands-on experience building real-world applications.</p><p>At Bilginç IT Academy, we offer a range of <a href="https://bilginc.com/en/training/developing-applications-using-reactjs-713-training/" target="_blank">React JS courses</a> designed for beginners and experienced developers alike. Our courses cover everything from the basics of React JS to more advanced topics like Redux and server-side rendering. With our expert instructors and practical, project-based approach, you'll gain the skills and confidence you need to build powerful React JS applications.</p><p>So why wait? Enroll in one of our React JS courses today and take your web development skills to the next level! Contact us today and let's find the right React JS course for you together. </p>
+                        </p>
+
+                        <p>&nbsp;</p>
+
+
+                    </div>
+                    <hr />
+                    <script type="IN/FollowCompany" data-id="2358781" data-counter="bottom">
+                    </script>
+                    <hr />
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="widget-area">
+
+                        <button id="btnrelatedtrainings" class="btn btn-warning btn-block">
+                            Related Trainings
+                        </button>
+                        <br />
+
+
+                    <div class="form-area widget-item">
+                        
+<form method="post" id="Product_Side_Form" action="/en/productleadform/">
+    <span>
+        Contact us for more detail about our trainings and for all other enquiries!
+    </span>
+    <br />
+    <br />
+    <div class="form-group">
+        <input type="text" class="form-control" id="name" name="name" placeholder="Name Surname" required>
+    </div>
+
+    <div class="form-group">
+        <input type="text" class="form-control" id="email" name="email" placeholder="Business Email" required>
+    </div>
+
+    <div class="form-group">
+        <input type="text" class="form-control" id="phone" name="phone" placeholder="Phone Number" required>
+    </div>
+
+    <div class="form-group">
+        <input type="text" class="form-control" id="company" name="company" placeholder="Company">
+    </div>
+
+    <div class="form-group">
+        <input type="text" class="form-control" id="title" name="title" placeholder="Position">
+    </div>
+
+    <div class="form-group">
+        <textarea class="form-control" id="message" name="message" rows="5" placeholder="Leave us your message"></textarea>
+    </div>
+
+    <div class="col-12" id="requestedDateArea">
+
+    </div>
+
+    <input id="pageName" name="pageName" type="hidden" value="" />
+    <input id="pageUrl" name="pageUrl" type="hidden" value="bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/" />
+    <input id="requestedDate" name="requestedDate" type="hidden" value="" />
+
+    <button type="submit" class="btn send-button">Submit</button>
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8Bm4EOxex4hLl9acrMvY2IopZI7xyIizyTLWNresDbaSKMf0seVSAvwVIWjuWvh37GdQtEVcJkDUqDd18EvGNCqx3MvV7u0OxibFNQ_JzLozyInmcUwgLM9gFRCtBoxLp6SquzpuhzUbqye3LOqo3xU" /></form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Candidate Details -->
+
+
+    <section class="blog-details-area pt-5">
+        <div class="container">
+            <div class="details-item">
+                <div class="details-date">
+                    <div class="row">
+                        <div class="col-sm-12">
+
+                            <div id="accordion" class="faq-accordion">
+
+                                    <div class="card">
+                                        <div class="card-header" id="heading_141">
+                                            <h5 class="mb-0">
+                                                <button class="btn btn-link" data-toggle="collapse" data-target="#collapse_141" aria-expanded="false" aria-controls="collapse_141">
+                                                    What is the difference between ReactNative and ReactJS?
+                                                </button>
+                                            </h5>
+                                        </div>
+
+                                        <div id="collapse_141" class="collapse" aria-labelledby="heading_141" data-parent="#accordion">
+                                            <div class="card-body">
+
+                                                React JS is a JavaScript library used for building web applications, while React Native is a framework for building mobile applications using JavaScript and React. While React JS is designed for building web interfaces, React Native allows developers to build native mobile applications for iOS and Android using a similar component-based approach. This means that developers can reuse much of their React JS code when building mobile applications with React Native, but will also need to learn the specific platform differences and limitations. Overall, React JS and React Native are both powerful tools for building modern, dynamic applications, but they serve different purposes and require different skillsets.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="company-area pt-100" id="relatedtrainings">
+        <div class="container">
+            <div class="section-title three">
+                <h2>Related Trainings</h2>
+            </div>
+            <div class="row no-gutters" id="productList">
+                    
+    <div class="col-sm-6 col-lg-3 col-md-4">
+        <div class="company-item d-flex flex-column">
+
+                <div class="feature-top-right">
+                    <span>Guaranteed to run</span>
+                </div>
+
+            <div class="top mt-auto">
+                <h3>
+                    <a href="/en/training/developing-applications-using-reactjs-713-training/">
+                        Developing Applications using ReactJS
+                    </a>
+                </h3>
+                <p>
+                    <a href="/en/training/developing-applications-using-reactjs-713-training/">
+                        This three-day course is designed for developers who are already familiar with JavaScript, including...
+                    </a>
+                    
+                </p>
+            </div>
+
+            <div class="bottom">
+                <ul>
+                    <li>Classroom</li>
+                    <li>Virtual Classroom</li>
+                    <li>Online</li>
+                </ul>
+
+
+                    <h4>3 Day</h4>
+
+                
+            </div>
+        </div>
+    </div>
+
+                    
+    <div class="col-sm-6 col-lg-3 col-md-4">
+        <div class="company-item d-flex flex-column">
+
+                <div class="feature-top-right">
+                    <span>Guaranteed to run</span>
+                </div>
+
+            <div class="top mt-auto">
+                <h3>
+                    <a href="/en/training/introduction-to-reactnative-873-training/">
+                        Introduction to ReactNative
+                    </a>
+                </h3>
+                <p>
+                    <a href="/en/training/introduction-to-reactnative-873-training/">
+                        This one-day course is designed for developers who already have good ReactJS knowledge and wish to...
+                    </a>
+                    
+                </p>
+            </div>
+
+            <div class="bottom">
+                <ul>
+                    <li>Classroom</li>
+                    <li>Virtual Classroom</li>
+                    <li>Online</li>
+                </ul>
+
+
+                    <h4>1 Day</h4>
+
+                
+            </div>
+        </div>
+    </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <div class="person-details-area mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <div class="section-title">
+                        <h2>Latest Blogs</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="details-item">
+
+                        <div class="blog-details-area">
+                            <div class="details-item">
+                                <div class="details-date">
+                                    <div class="row">
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/how-oracles-transformational-technology-powers-prada-5925/">
+                                                        <h4>HOW ORACLE'S TRANSFORMATIONAL TECHNOLOGY POWERS PRADA</h4>
+
+                                                        <span>Oracle's Cloud Solutions drive innovation and personalization for international retailers like Prada. Read this interesting case study and learn more about Oracle's transformational technology.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/devops-engineer-career-path-5926/">
+                                                        <h4>DEVOPS ENGINEER CAREER PATH</h4>
+
+                                                        <span>The essential abilities required to be a DevOps Engineer are included in this career path. It encompasses the development, deployment, and management processes and tools for highly available, scalable, and resilient software.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/risk-management-in-the-digital-age-5922/">
+                                                        <h4>RISK MANAGEMENT IN THE DIGITAL AGE</h4>
+
+                                                        <span>The digital age, with all its advantages, has brought forth challenges that organizations cannot afford to overlook. Ensuring that risks are managed effectively is crucial, and for that, CRISC-certified professionals are the need of the hour.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/top-5-secrets-of-high-performing-teams-5921/">
+                                                        <h4>TOP 5 SECRETS OF HIGH-PERFORMING TEAMS</h4>
+
+                                                        <span>The high-performance team is regarded as tight-knit, focused on their goal and have supportive processes that will enable any team member to surmount any barriers in achieving the team's goals.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/7-tips-to-manage-your-software-team-in-2023-5916/">
+                                                        <h4>7 TIPS TO MANAGE YOUR SOFTWARE TEAM IN 2023</h4>
+
+                                                        <span>Managing programming teams is not always easy. Programmers have very different working habits and ways of thinking, and a good manager must take these into account.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/top-25-vmware-interview-questions-and-answers-2023-5917/">
+                                                        <h4>TOP 25 VMWARE INTERVIEW QUESTIONS AND ANSWERS 2023</h4>
+
+                                                        <span>In this blog post, you'll find frequently asked VMware interview questions and answers with explanations to help you prepare for your interview.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="related-blog">
+
+                                                    <a href="/en/blog/prince2-7th-edition-coming-soon-5918/">
+                                                        <h4>PRINCE2 7TH EDITION (COMING SOON)</h4>
+
+                                                        <span>PRINCE2® 7th Edition is launching in the Autumn! Let's explore this new version together and see all training options.</span>
+
+                                                        <i class='bx bx-right-arrow-alt'></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <footer class="pt-100 mb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                        <ul class="d-flex flex-wrap footer-links">
+                            <li class="list-group-item">
+                                <a target="_blank" href="/en/trainings/">Training Catalog</a>
+                            </li>
+                            <li class="list-group-item">
+                                <a target="_blank" href="/en/trainingcalendar/">Training Calendar</a>
+                            </li>
+
+                            <li class="list-group-item">
+                                <a href="/en/blog/">Blog</a>
+                            </li>
+                            <li class="list-group-item">
+                                <a href="/en/online-academy/videos/">Videos</a>
+                            </li>
+
+                            <li class="list-group-item">
+                                <a href="/en/66/privacy-agreement-and-terms-of-use/">Privacy Agreement and Terms of Use</a>
+                            </li>
+                            <li class="list-group-item">
+                                <a href="/en/1090/distance-sales-agreement/">Distance Sales Agreement</a>
+                            </li>
+                            <li class="list-group-item">
+                                <a href="/en/1093/consumer-rights-withdrawal-cancellation-return/">Consumer Rights Withdrawal Cancellation Return Terms</a>
+                            </li>
+                        </ul>
+                </div>
+
+                <div class="col-12 text-center">
+
+                        <div class="mt-5 mb-5">
+                            <img src="//cdn.bilginc.com/assets/img/logo_band_colored.svg" width="363" height="27" alt="Bilginç IT Academy" />
+                        </div>
+
+
+                            <span>Maslak Mahallesi, Maslak Meydan Sk.<br />No:5. Spring Giz Plaza.<br />Maslak/İstanbul</span>
+                    <div class="mt-3">
+                        <br />
+                        <a href="mailto:info@bilginc.com" onclick="gtag('event','click',{'event_category':'Mail_Footer','event_label':'bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/'})" class="text-black">info@bilginc.com</a>
+
+                        <a href="tel:+902122827700" class="footer-phone" onclick="gtag('event','click',{'event_category':'Phone_Footer','event_label':'bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/'})">
+                            +90 212 282 7700
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <div class="copyright-area">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="copyright-item">
+
+                        <ul>
+                            <li>
+                                <a href="https://www.linkedin.com/company/bilgincitacademy/" title="bilginç linkedin" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin-square'></i></a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/bilgincitacademy/" title="bilginç instagram" target="_blank" rel="noopener noreferrer"><i class='bx bxl-instagram'></i></a>
+                            </li>
+                            <li>
+                                <a href="https://www.facebook.com/BilgincITAcademy/" title="bilginç facebook" target="_blank" rel="noopener noreferrer"><i class='bx bxl-facebook'></i></a>
+                            </li>
+                            <li>
+                                <a href="https://twitter.com/bilgincitacadem" title="bilginç twitter" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" version="1.1" height="1em">
+                                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+                                    </svg>
+
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.youtube.com/channel/UCnA9cQn4iia5Pfp9iJpBWLA" title="bilginç youtube" target="_blank" rel="noopener noreferrer"><i class='bx bxl-youtube'></i> </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="copyright-item">
+                        <p> Bilginç IT Academy All Rights Reserved</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8Bm4EOxex4hLl9acrMvY2IopZI7xyIizyTLWNresDbaSKMf0seVSAvwVIWjuWvh37GdQtEVcJkDUqDd18EvGNCqx3MvV7u0OxibFNQ_JzLozyInmcUwgLM9gFRCtBoxLp6SquzpuhzUbqye3LOqo3xU" />
+
+<input id="searchURL" name="searchURL" type="hidden" value="/en/searchwithajax/" /><input id="currentCulture" name="currentCulture" type="hidden" value="en" />
+    <input id="searchAllText" name="searchAllText" type="hidden" value="View all search results" />
+
+        <div id="cookieConsent">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 col-sm-12">
+                        <span>
+                            By using this website you agree to let us use cookies. For further information about our use of cookies, check out our <a href="/en/59/cookie-policy"  class="text-white text-decoration-underline">Cookie Policy</a>.
+                        </span>
+                    </div>
+                    <div class="col-lg-2 col-sm-12 kkvk-right">
+                        <button type="button" data-dismiss="alert" class="btn btn-warning" id="accept_kvkk_gdpr" aria-label="Accept">
+                            <span aria-hidden="true">
+                                Accept
+                            </span>
+                        </button>
+                        <span id="kvkk_gdpr_accept_loading">
+                            <i class="bx bx-loader-alt bx-spin"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <div class="modal fade" id="searchModal" data-backdrop="static" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-xl" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true"><i class="bx bxs-x-circle"></i> Close</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="input-group mb-3 main-search-area">
+                                    <input type="text" id="mainSearch" class="form-control" placeholder="Search" aria-label="Search" aria-describedby="basic-addon2">
+                                    <div class="input-group-append">
+                                        <span class="input-group-text" id="basic-addon2"><i class='bx bx-search-alt'></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-12" id="search-results"></div>
+                            <div id="loadingSearch">
+                                <i class="bx bx-loader-alt bx-spin"></i>
+                            </div>
+                            <div id="noResult">
+                                No results found!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+ 
+    <!-- Image Modal -->
+
+    <div id="toTop" class="back-to-top-btn">
+        <ul class="nav flex-column aw-right-buttons">
+            <li class="nav-item aw-phone-button">
+                <a href="tel:+902122827700" id="always-visible-phone" name="always-visible-phone" title="+902122827700">
+                    <i class='bx bxs-phone-call'></i>
+                </a>
+            </li>
+            <li class="nav-item aw-mail-button">
+                    <button type="button" id="goto-form-button" title="contact us">
+                        <i class='bx bx-mail-send'></i>
+                    </button>
+            </li>
+            <li class="nav-item aw-whatsapp-button">
+
+                    <a href="https://api.whatsapp.com/send?phone=+905493243208&text=about https://bilginc.com" target="_blank" rel="noopener noreferrer" id="bottomBtnPhone" onclick="gtag('event','click',{'event_category':'Whatsapp_Button','event_label':'bilginc.com/en/blog/a-beginners-guide-to-react-js-2023-edition-5806/'})" aria-label="whatsapp"><i class='bx bxl-whatsapp'></i></a>
+
+            </li>
+        </ul>
+    </div>
+
+
+
+    
+    <script src="//cdn.bilginc.com/assets/js/minified/merge.min.js"></script>
+
+
+
+    
+    <script>
+        $(document).ready(function () {
+
+            $("#pageName").val("A BEGINNER'S GUIDE TO REACT JS - 2023 EDITION");
+
+            $("#btnrelatedtrainings").click(function () {
+                $(window).scrollTop($('#relatedtrainings').offset().top - 100);
+            });
+
+            $("#btnwatchvideo").click(function () {
+                $(window).scrollTop($('.video-btn').offset().top - 100);
+            });
+
+            $("#goto-form-button").click(function () {
+
+                $(window).scrollTop($('.form-area').offset().top - 150);
+
+                $('.form-area').animate({ 'opacity': '0.5' }, 1000, function () {
+                    $('.form-area').css({
+                        'backgroundColor': '#ffc107',
+                        'opacity': '1'
+                    });
+                });
+            });
+
+        });
+    </script>
+
+
+    <script>
+        $(".details-item img").hide();
+
+        var loadedOnScroll = false;
+
+        $(window).scroll(function () {
+            if (!loadedOnScroll) {
+
+                var scrollTop = $(window).scrollTop();
+
+                if (scrollTop > 70) {
+                    var linkedinScript = document.createElement("script");
+
+                    linkedinScript.innerHTML = "lang: en_US";
+                    linkedinScript.src = "https://platform.linkedin.com/in.js";
+
+                    document.body.appendChild(linkedinScript);
+
+                    loadedOnScroll = true;
+
+                    $(".details-item img").show();
+                }
+
+                $("#youtubeModalButton").show();
+            }
+        });
+    </script>
+
+
+
+    <script>
+        var isModalShow = '';
+
+        if (isModalShow !== "false") {
+        $('#imageModal').modal('show');
+        }
+
+    </script>
+
+
+
+    <script defer type="text/javascript">
+        var isLoadedJS = false;
+        $(window).on("scroll", function () {
+            if (!isLoadedJS) {
+                if ($(window).scrollTop() > 50) {
+                    isLoadedJS = true;
+                    (function () {
+                        var s = document.getElementsByTagName("script")[0];
+                        var b = document.createElement("script");
+                        b.type = "text/javascript"; b.async = true;
+                        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+                        s.parentNode.insertBefore(b, s);
+                    })();
+
+                    !function (f, b, e, v, n, t, s) {
+                        if (f.fbq) return; n = f.fbq = function () {
+                            n.callMethod ?
+                                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                        };
+                        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+                        n.queue = []; t = b.createElement(e); t.async = !0;
+                        t.src = v; s = b.getElementsByTagName(e)[0];
+                        s.parentNode.insertBefore(t, s)
+                    }(window, document, 'script',
+                        'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', '1004736389587877');
+                    fbq('track', 'PageView');
+
+                    _linkedin_partner_id = "1122972";
+                    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+                    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+                }
+            }
+        });
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none;" alt="Bilginç IT Academy" src="https://px.ads.linkedin.com/collect/?pid=1122972&fmt=gif" />
+    </noscript>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+             src="https://www.facebook.com/tr?id=1004736389587877&ev=PageView&noscript=1" alt="Bilginç IT Academy" />
+    </noscript>
+</body>
+</html>
